@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peli - Travel World</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <h1>Travel World</h1>
+
+    <nav aria-label="Päävalikko">
+      <button id="menuBtn" aria-label="Avaa valikko"
+              aria-expanded="false" aria-controls="navLinks">☰</button>
+
+      <ul id="navLinks">
+        <li><a href="index.html">Etusivu</a></li>
+        <li><a href="gallery.html">Galleria</a></li>
+        <li><a href="game.html">Peli</a></li>
+      </ul>
+
+      <button id="themeBtn">🌙 Vaihda teemaa</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="game">
+
+      <h2>Matkailupeli</h2>
+
+      <p>Testaa, kuinka nopeasti löydät matkakohteen!</p>
+
+      <p>
+        Klikkaa maapalloa mahdollisimman monta kertaa
+        20 sekunnin aikana.
+      </p>
+
+      <button id="startBtn">Aloita peli</button>
+
+      <div id="gameArea">
+        <button id="targetBtn" aria-label="Kerää piste">🌍</button>
+      </div>
+
+      <p>Pisteet: <span id="score">0</span></p>
+
+      <p>Aikaa jäljellä: <span id="time">20</span> sekuntia</p>
+
+      <p id="gameMessage" role="status" aria-live="polite"></p>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Travel World &copy; 2026</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galleria - Travel World</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <h1>Travel World</h1>
+
+    <nav aria-label="Päävalikko">
+      <button id="menuBtn" aria-label="Avaa valikko"
+              aria-expanded="false" aria-controls="navLinks">☰</button>
+
+      <ul id="navLinks">
+        <li><a href="index.html">Etusivu</a></li>
+        <li><a href="gallery.html">Galleria</a></li>
+        <li><a href="game.html">Peli</a></li>
+      </ul>
+
+      <button id="themeBtn">🌙 Vaihda teemaa</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <h2>Matkakuvagalleria</h2>
+    <p>Katso kuvia upeista matkakohteista ympäri maailmaa.</p>
+    <p>Klikkaa kuvaa nähdäksesi sen suurempana.</p>
+
+    <section class="gallery" aria-label="Matkakuvat">
+
+      <img
+        src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=600"
+        alt="Italian rannikko"
+        tabindex="0">
+
+      <img
+        src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600"
+        alt="Pariisin kaupunki"
+        tabindex="0">
+
+      <img
+        src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600"
+        alt="New Yorkin kaupunki"
+        tabindex="0">
+
+      <img
+        src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600"
+        alt="Kreikan saari"
+        tabindex="0">
+
+      <img
+        src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=600"
+        alt="Vuoristomaisema"
+        tabindex="0">
+
+      <img
+        src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=600"
+        alt="Trooppinen ranta"
+        tabindex="0">
+
+    </section>
+
+  </main>
+
+  <div id="lightbox" role="dialog" aria-modal="true"
+       aria-label="Suurennettu matkakuva">
+
+    <button id="closeLightbox">Sulje ✕</button>
+
+    <button id="previousImage" aria-label="Edellinen kuva">❮</button>
+
+    <img id="lightboxImage" src="" alt="">
+
+    <button id="nextImage" aria-label="Seuraava kuva">❯</button>
+
+  </div>
+
+  <footer>
+    <p>Travel World &copy; 2026</p>
+  </footer>
+
+</body>
+</html>

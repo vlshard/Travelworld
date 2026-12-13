@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel World - Etusivu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <h1>Travel World</h1>
+
+    <nav aria-label="Päävalikko">
+      <button id="menuBtn" aria-label="Avaa valikko"
+              aria-expanded="false" aria-controls="navLinks">☰</button>
+
+      <ul id="navLinks">
+        <li><a href="index.html">Etusivu</a></li>
+        <li><a href="gallery.html">Galleria</a></li>
+        <li><a href="game.html">Peli</a></li>
+      </ul>
+
+      <button id="themeBtn">🌙 Vaihda teemaa</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <h2>Löydä seuraava matkakohteesi</h2>
+      <p>Inspiroidu ja löydä uusia paikkoja maailmalta.</p>
+    </section>
+
+    <section class="carousel">
+      <h2>Suosittuja matkakohteita</h2>
+
+      <div class="carousel-container">
+
+        <button id="prevBtn" aria-label="Edellinen kuva">❮</button>
+
+        <div class="slide">
+          <img
+            id="slideImage"
+            src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1000"
+            alt="Italian rannikko">
+
+          <p id="slideCaption">Kaunis Italian rannikko</p>
+        </div>
+
+        <button id="nextBtn" aria-label="Seuraava kuva">❯</button
